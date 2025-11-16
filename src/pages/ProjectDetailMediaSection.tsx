@@ -15,7 +15,7 @@ const ProjectDetailMediaSection: React.FC<Props> = ({
   description5, // ✅ 구조 분해 추가
 
 }) => {
-  if (id === "3") {
+  if (id === "") {
     return (
       <ProjectDetailMedia
         video="https://player.vimeo.com/video/1125201347?badge=0&autopause=0&player_id=0&app_id=58479"
@@ -28,7 +28,7 @@ const ProjectDetailMediaSection: React.FC<Props> = ({
     );
   }
 
-  if (id === "4") {
+  if (id === "10") {
     return (
       <ProjectDetailMedia
         video="https://player.vimeo.com/video/1124760235?h=8e72d8e123&badge=0&autopause=0&player_id=0&app_id=58479"
@@ -41,7 +41,7 @@ const ProjectDetailMediaSection: React.FC<Props> = ({
     );
   }
 
-    if (id === "5") {
+    if (id === "12") {
     return (
       <ProjectDetailMedia
         video="https://player.vimeo.com/video/1124735859?badge=0&autopause=0&player_id=0&app_id=58479"

@@ -92,7 +92,14 @@ All colors MUST be HSL.
   * {
     @apply border-border;
   }
-
+  @font-face {
+    font-family: "suit";
+    src: url("/fonts/SUIT-Regular.woff2") format("woff2"),
+         url("/fonts/SUIT-Regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
   body {
     @apply bg-background text-foreground font-sans antialiased;
   }
@@ -105,11 +112,8 @@ All colors MUST be HSL.
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  },
+    .font-suit {
+    font-family: "suit", sans-serif;
   }
-}
-.eb-garamond {
-  font-family: "EB Garamond", serif;
-  font-optical-sizing: auto;
-  font-weight: 400; /* 가벼운 느낌: 400 / 두꺼운 제목용: 700~800 */
-  font-style: normal; /* 기울임체 쓰고 싶으면 italic */
 }

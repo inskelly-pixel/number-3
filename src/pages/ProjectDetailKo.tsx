@@ -93,7 +93,7 @@ const ProjectDetailKo = () => {
             return (
               <div
                 key={tsIndex}
-                className="absolute flex flex-col items-start p-3 text-base rounded-lg z-50"
+                className="absolute flex flex-col items-start p-3 text-sm rounded-lg z-50"
                 style={{
                   top: textSet.position?.top,
                   left: textSet.position?.left,
@@ -109,7 +109,7 @@ const ProjectDetailKo = () => {
                 {textSet.texts?.map((txt, i) => (
                   <p
                     key={i}
-                    className="mb-1 whitespace-pre-line leading-[1.9]"
+                    className="mb-1 whitespace-pre-line leading-[2]"
                   >
                     {txt}
                   </p>
@@ -134,7 +134,7 @@ const ProjectDetailKo = () => {
     Other Projects
   </h3>
 
-  <div className="flex flex-col space-y-2 text-sm text-gray-500">
+  <div className="flex flex-col space-y-2 text-sm mr-8 text-gray-500">
     {projectsKo
       .filter((p) => p.id !== project.id)
       .map((p) => (
@@ -143,7 +143,7 @@ const ProjectDetailKo = () => {
           to={`/project-ko/${p.id}`}
           className="hover:text-black transition-colors flex items-center"
         >
-          <span className="italic flex items-center ml-[1000px] gap-8">
+          <span className=" flex items-center ml-[1000px] gap-8">
             <span>{p.number}</span>
             {p.title}
           </span>

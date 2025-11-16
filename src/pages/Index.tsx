@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { projects } from "../data/projects";
+import { projects, projectsKo } from "../data/projects";
 import { useEffect, useState } from "react";
 
 const Index = () => {
@@ -52,39 +52,38 @@ const Index = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white text-black font-helvetica">
+    <div className="min-h-screen bg-white text-black">
       {/* Header */}
       <header className="container mx-auto px-10 py-12">
         {/* Left-Center 그룹 */}
         <div className="flex flex-wrap md:flex-nowrap items-start gap-[60px]">
           {/* Left */}
           <div className="space-y-1">
-            <h1 className="text-3xl md:text-2xl font-normal">Eun Kyeol Kim</h1>
-            <p className="text-sm md:text-base text-gray-500 w-[200px] leading-tight">
-              Ewha Womans University Visual Design major,
+            <h1 className="text-3xl md:text-2xl font-normal font-helvetica">Eun Kyeol Kim</h1>
+            <p className="text-sm md:text-base text-gray-500 w-[220px] !leading-[1.7]">
+              이화여자대학교 시각디자인 전공
               <br />
-              double major in Art History
+              미술사학 복수 전공
             </p>
           </div>
 
           {/* Center */}
-          <div className="space-y-1 max-w-[400px]">
+          <div className="space-y-1 max-w-[420px]">
             <h2 className="text-3xl md:text-2xl w-[400px] font-normal">Perspective</h2>
-            <p className="text-sm md:text-base text-gray-500 leading-snug">
-              I pursue digital communication design that connects the contexts of everyday life.
-              With an integrative mindset and flexible, experimental perspective, I strive to present creative visual solutions.
+            <p className="text-sm md:text-base text-gray-500 !leading-[1.8]">
+              저는 일상의 맥락을 연결하는 커뮤니케이션 디자인을 추구합니다. 통합적인 사고방식과 유연하며 실험적인 관점을 바탕으로 창의적인 시각적 솔루션을 제시하고자 합니다.
             </p>
           </div>
 {/* Right */}
 <div className="flex flex-col text-sm text-gray-500 space-y-2 z-10 max-w-[350px] ml-auto">
   <h3 className="text-black text-2xl mb-2">Portfolio</h3>
-  {projects.map((p) => (
+  {projectsKo.map((p) => (
     <Link
       key={p.id}
-      to={`/project/${p.id}`}
+      to={`/project-ko/${p.id}`}
       className="hover:text-black transition-colors flex items-center justify-between w-full"
     >
-      <span className="italic flex items-center gap-6">
+      <span className="flex items-center gap-6">
         <span>{p.number}</span>
         {p.title}
       </span>
@@ -162,12 +161,12 @@ const Index = () => {
             >
               <div className="relative inline-block">
                 <span
-                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 rounded-full bg-[#FFF000]"
+                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-5 h-16 rounded-full bg-[#FFF000]"
                   aria-hidden="true"
                 />
                 <Link
-                  to={`/project/${item.id}`}
-                  className="relative z-10 text-black group-hover:text-black font-helvetica text-base flex items-center justify-center w-14 h-14 transition-colors duration-300"
+                  to={`/project-ko/${item.id}`}
+                  className="relative z-10 font-medium text-black group-hover:text-black font-helvetica text-xl flex items-center justify-center w-14 h-14 transition-colors duration-300"
                 >
                   {item.id}
                 </Link>
